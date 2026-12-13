@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Blender backups
+*.blend1
+*.blend2
+
+# Large media, renders and archives
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.wav
+*.mp3
+*.zip
+renders/
+temp/
+
+# OS files
+.DS_Store
+Thumbs.db
