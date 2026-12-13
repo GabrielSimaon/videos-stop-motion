@@ -3,6 +3,7 @@
   "displayName": "Stop Motion Massinha 3D",
   "description": "Suite completa de producao 3D em massinha fosca para Reels/Shorts: criacao de roteiros virais com humor quebradao e texto pronto para ElevenLabs (criar-roteiros), criacao de cenarios com fisica real validada em repouso/compostos/dobradicas (fazer-cenarios), biblioteca de animacoes FK/pose-to-pose com medidas e distancias seguras (criar-animacoes) e producao rapida de videos verticais 1080x1920 com auditoria BVH de colisoes e padrao 30 fps on-2s (video-stop-motion).",
   "version": "2.2.0",
+  "repository": "https://github.com/GabrielSimaon/videos-stop-motion",
   "suggestedPrompts": [
     "Crie um roteiro viral com humor quebradao e texto pro ElevenLabs",
     "Crie um cenario 3D estilo massinha fosca ou novas animacoes no Blender",
